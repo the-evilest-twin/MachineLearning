@@ -1,7 +1,7 @@
 Digital Twin AI Control Loop
 
 Lightweight polling and command loop for the LEGO car Digital Twin project.
-Polls ultrasound/gyro sensor readings from the REST API, applies rule-based decisions
+Polls ultrasound  sensor readings from the REST API, applies rule-based decisions
 (placeholder for a future RL model), and posts movement commands.
 
 ## Setup
