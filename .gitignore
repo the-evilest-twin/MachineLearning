@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm / IDE files
+.idea/
+.vscode/
+
+# Environment variables and local logs/DBs
+.env
+*.log
+digital_twin_db.json
